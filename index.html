@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI School</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <button class="icon-btn" id="menuToggle" aria-label="切換選單">☰</button>
+    <div class="brand">AI School</div>
+    <nav class="top-nav" role="navigation" aria-label="主要導覽">
+      <a href="#home" data-section="home" class="nav-link">Home</a>
+      <a href="#about-vision" data-section="about-vision" class="nav-link">About AI School</a>
+      <a href="#programs-honors" data-section="programs-honors" class="nav-link">Programs</a>
+      <a href="#curriculum-roadmap" data-section="curriculum-roadmap" class="nav-link">Curriculum</a>
+      <a href="#admissions-who" data-section="admissions-who" class="nav-link">Admissions</a>
+      <a href="#outcomes-projects" data-section="outcomes-projects" class="nav-link">Student Outcomes</a>
+      <a href="#news-insights" data-section="news-insights" class="nav-link">News & Insights</a>
+      <a href="#partners-schools" data-section="partners-schools" class="nav-link">For Partners</a>
+      <a href="#contact-consultation" data-section="contact-consultation" class="nav-link">Contact</a>
+    </nav>
+    <button class="icon-btn" id="themeToggle" aria-label="切換主題">🌙</button>
+    <input id="siteSearch" class="search-input" type="search" placeholder="搜尋分頁…">
+  </header>
+  <div class="breadcrumb" id="breadcrumb"></div>
+
+  <div class="layout">
+    <aside class="sidebar" role="navigation" aria-label="側欄導覽">
+      <div class="menu-group" data-group="about">
+        <button class="group-title" aria-expanded="true">About AI School</button>
+        <ul>
+          <li><a href="#about-vision" data-section="about-vision">Vision & Mission</a></li>
+          <li><a href="#about-philosophy" data-section="about-philosophy">Educational Philosophy</a></li>
+          <li><a href="#about-leadership" data-section="about-leadership">Leadership & Advisory Board</a></li>
+          <li><a href="#about-partners" data-section="about-partners">Global Partners</a></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="programs">
+        <button class="group-title" aria-expanded="false">Programs</button>
+        <ul>
+          <li><a href="#programs-honors" data-section="programs-honors">AI Honors Program (Grades 9–12)</a></li>
+          <li><a href="#programs-dual" data-section="programs-dual">Dual Diploma / International Pathway</a></li>
+          <li><a href="#programs-middle" data-section="programs-middle">Middle School AI Explorers</a></li>
+          <li><a href="#programs-camps" data-section="programs-camps">AI Camps & Intensives</a></li>
+          <li><a href="#programs-research" data-section="programs-research">AI Research / Internship</a></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="curriculum">
+        <button class="group-title" aria-expanded="false">Curriculum</button>
+        <ul>
+          <li><a href="#curriculum-roadmap" data-section="curriculum-roadmap">Curriculum Roadmap (2–3 Years)</a></li>
+          <li><a href="#curriculum-catalog" data-section="curriculum-catalog">Course Catalog</a></li>
+          <li><a href="#curriculum-capstone" data-section="curriculum-capstone">Capstone & Portfolio System</a></li>
+          <li><a href="#curriculum-assessment" data-section="curriculum-assessment">Assessment & Credentials</a></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="admissions">
+        <button class="group-title" aria-expanded="false">Admissions</button>
+        <ul>
+          <li><a href="#admissions-who" data-section="admissions-who">Who Should Apply</a></li>
+          <li><a href="#admissions-process" data-section="admissions-process">Application Process</a></li>
+          <li><a href="#admissions-tuition" data-section="admissions-tuition">Tuition & Scholarships</a></li>
+          <li><a href="#admissions-faq" data-section="admissions-faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="outcomes">
+        <button class="group-title" aria-expanded="false">Student Outcomes</button>
+        <ul>
+          <li><a href="#outcomes-projects" data-section="outcomes-projects">Student Projects</a></li>
+          <li><a href="#outcomes-awards" data-section="outcomes-awards">Competitions & Awards</a></li>
+          <li><a href="#outcomes-universities" data-section="outcomes-universities">University Destinations</a></li>
+          <li><a href="#outcomes-testimonials" data-section="outcomes-testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="news">
+        <button class="group-title" aria-expanded="false">News & Insights</button>
+        <ul>
+          <li><a href="#news-insights" data-section="news-insights">AI Education Insights</a></li>
+          <li><a href="#news-school" data-section="news-school">School News</a></li>
+          <li><a href="#news-events" data-section="news-events">Events & Talks</a></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="partners">
+        <button class="group-title" aria-expanded="false">For Partners</button>
+        <ul>
+          <li><a href="#partners-schools" data-section="partners-schools">Schools Partnership</a></li>
+          <li><a href="#partners-universities" data-section="partners-universities">University Collaboration</a></li>
+          <li><a href="#partners-industry" data-section="partners-industry">Industry & Research</a></li>
+          <li><a href="#partners-join" data-section="partners-join">Become a Partner</a></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="contact">
+        <button class="group-title" aria-expanded="false">Contact</button>
+        <ul>
+          <li><a href="#contact-consultation" data-section="contact-consultation">Book a Consultation</a></li>
+          <li><a href="#contact-info" data-section="contact-info">Campus / Online Info</a></li>
+          <li><a href="#contact-media" data-section="contact-media">Media & Press</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main id="content">
+      <section id="home" class="page-section">
+        <div class="hero">
+          <h1>AI School</h1>
+          <p>匯聚 AI 教育、課程與升學資源，為未來鋪路。</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#programs-honors" data-section="programs-honors">Explore Programs</a>
+            <a class="secondary-btn" href="#admissions-process" data-section="admissions-process">Apply Now</a>
+          </div>
+        </div>
+        <div class="quick-cards">
+          <a class="card" href="#curriculum-roadmap" data-section="curriculum-roadmap">
+            <div class="card-title">Curriculum Roadmap</div>
+            <div class="card-desc">2–3 年學習藍圖</div>
+          </a>
+          <a class="card" href="#outcomes-projects" data-section="outcomes-projects">
+            <div class="card-title">Student Projects</div>
+            <div class="card-desc">精選作品與成果</div>
+          </a>
+          <a class="card" href="#news-insights" data-section="news-insights">
+            <div class="card-title">AI Insights</div>
+            <div class="card-desc">教育觀察與趨勢</div>
+          </a>
+        </div>
+      </section>
+
+      <section id="about-vision" class="page-section">
+        <h1>Vision & Mission</h1>
+        <p>此處為「願景與使命」內容占位。</p>
+      </section>
+      <section id="about-philosophy" class="page-section">
+        <h1>Educational Philosophy</h1>
+        <p>此處為「教育理念」內容占位。</p>
+      </section>
+      <section id="about-leadership" class="page-section">
+        <h1>Leadership & Advisory Board</h1>
+        <p>此處為「領導與顧問團隊」內容占位。</p>
+      </section>
+      <section id="about-partners" class="page-section">
+        <h1>Global Partners</h1>
+        <p>此處為「全球夥伴」內容占位。</p>
+      </section>
+
+      <section id="programs-honors" class="page-section">
+        <h1>AI Honors Program (Grades 9–12)</h1>
+        <p>此處為「高中 AI 榮譽計畫」內容占位。</p>
+      </section>
+      <section id="programs-dual" class="page-section">
+        <h1>Dual Diploma / International Pathway</h1>
+        <p>此處為「雙學位／國際升學途徑」內容占位。</p>
+      </section>
+      <section id="programs-middle" class="page-section">
+        <h1>Middle School AI Explorers</h1>
+        <p>此處為「國中 AI 探索者」內容占位。</p>
+      </section>
+      <section id="programs-camps" class="page-section">
+        <h1>AI Camps & Intensives</h1>
+        <p>此處為「AI 研習營與密集課程」內容占位。</p>
+      </section>
+      <section id="programs-research" class="page-section">
+        <h1>AI Research / Internship</h1>
+        <p>此處為「AI 研究／實習」內容占位。</p>
+      </section>
+
+      <section id="curriculum-roadmap" class="page-section">
+        <h1>Curriculum Roadmap (2–3 Years)</h1>
+        <p>此處為「課程路線圖（2–3 年）」內容占位。</p>
+      </section>
+      <section id="curriculum-catalog" class="page-section">
+        <h1>Course Catalog</h1>
+        <p>此處為「課程目錄」內容占位。</p>
+      </section>
+      <section id="curriculum-capstone" class="page-section">
+        <h1>Capstone & Portfolio System</h1>
+        <p>此處為「頂石計畫與作品集系統」內容占位。</p>
+      </section>
+      <section id="curriculum-assessment" class="page-section">
+        <h1>Assessment & Credentials</h1>
+        <p>此處為「評量與認證」內容占位。</p>
+      </section>
+
+      <section id="admissions-who" class="page-section">
+        <h1>Who Should Apply</h1>
+        <p>此處為「適合申請的學生」內容占位。</p>
+      </section>
+      <section id="admissions-process" class="page-section">
+        <h1>Application Process</h1>
+        <p>此處為「申請流程」內容占位。</p>
+      </section>
+      <section id="admissions-tuition" class="page-section">
+        <h1>Tuition & Scholarships</h1>
+        <p>此處為「學費與獎學金」內容占位。</p>
+      </section>
+      <section id="admissions-faq" class="page-section">
+        <h1>FAQ</h1>
+        <div class="faq">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">申請需要程式背景嗎？</button>
+            <div class="faq-a">不需要，課程包含入門模組，會依程度提供支援。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">課程是否提供線上選項？</button>
+            <div class="faq-a">提供線上與校區混合模式，可依需求選擇。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">是否有獎學金與助學？</button>
+            <div class="faq-a">提供需求型與績優型獎助，細節見 Tuition & Scholarships。</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="outcomes-projects" class="page-section">
+        <h1>Student Projects</h1>
+        <p>此處為「學生專案」內容占位。</p>
+      </section>
+      <section id="outcomes-awards" class="page-section">
+        <h1>Competitions & Awards</h1>
+        <p>此處為「競賽與獎項」內容占位。</p>
+      </section>
+      <section id="outcomes-universities" class="page-section">
+        <h1>University Destinations</h1>
+        <p>此處為「大學升學去向」內容占位。</p>
+      </section>
+      <section id="outcomes-testimonials" class="page-section">
+        <h1>Testimonials</h1>
+        <p>此處為「學生與家長評語」內容占位。</p>
+      </section>
+
+      <section id="news-insights" class="page-section">
+        <h1>AI Education Insights</h1>
+        <p>此處為「AI 教育觀察」內容占位。</p>
+      </section>
+      <section id="news-school" class="page-section">
+        <h1>School News</h1>
+        <p>此處為「校務新聞」內容占位。</p>
+      </section>
+      <section id="news-events" class="page-section">
+        <h1>Events & Talks</h1>
+        <p>此處為「活動與演講」內容占位。</p>
+      </section>
+
+      <section id="partners-schools" class="page-section">
+        <h1>Schools Partnership</h1>
+        <p>此處為「學校合作」內容占位。</p>
+      </section>
+      <section id="partners-universities" class="page-section">
+        <h1>University Collaboration</h1>
+        <p>此處為「大學合作」內容占位。</p>
+      </section>
+      <section id="partners-industry" class="page-section">
+        <h1>Industry & Research</h1>
+        <p>此處為「產業與研究合作」內容占位。</p>
+      </section>
+      <section id="partners-join" class="page-section">
+        <h1>Become a Partner</h1>
+        <p>此處為「成為夥伴」內容占位。</p>
+      </section>
+
+      <section id="contact-consultation" class="page-section">
+        <h1>Book a Consultation</h1>
+        <form id="consultationForm" class="form">
+          <div class="form-row">
+            <label for="name">姓名</label>
+            <input id="name" name="name" type="text" placeholder="您的姓名" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="example@mail.com" required>
+          </div>
+          <div class="form-row">
+            <label for="datetime">偏好日期與時間</label>
+            <input id="datetime" name="datetime" type="datetime-local" required>
+          </div>
+          <div class="form-row">
+            <label for="message">需求說明</label>
+            <textarea id="message" name="message" rows="4" placeholder="請簡述背景與需求" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="primary-btn">送出預約</button>
+          </div>
+          <div class="form-note" id="formNote"></div>
+        </form>
+      </section>
+      <section id="contact-info" class="page-section">
+        <h1>Campus / Online Info</h1>
+        <p>此處為「校區／線上資訊」內容占位。</p>
+      </section>
+      <section id="contact-media" class="page-section">
+        <h1>Media & Press</h1>
+        <p>此處為「媒體與新聞」內容占位。</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div>© AI School</div>
+  </footer>
+  <button id="backTop" class="back-top" aria-label="回到頂部">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

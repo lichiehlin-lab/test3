@@ -1,0 +1,245 @@
+:root {
+    --up-color: #eb4d4b;   /* 台股漲紅色 */
+    --down-color: #2ecc71; /* 台股跌綠色 */
+    --text-color: #2c3e50;
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --border-color: #e0e0e0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    background: var(--card-bg);
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.market-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    border: none;
+    background: none;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    color: #7f8c8d;
+    font-weight: 500;
+}
+
+.nav-btn:hover {
+    color: #2c3e50;
+}
+
+.nav-btn.active {
+    color: #2c3e50;
+    border-bottom-color: #2c3e50;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+}
+
+/* Sidebar */
+.index-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.index-card {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    cursor: pointer;
+    border-left: 4px solid transparent;
+    transition: all 0.2s;
+}
+
+.index-card:hover {
+    transform: translateY(-2px);
+}
+
+.index-card.active {
+    border-left-color: #3498db;
+    background-color: #f1f8ff;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.card-price {
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+}
+
+.card-change {
+    font-size: 14px;
+    margin-top: 4px;
+    display: block;
+}
+
+/* Detail Area */
+.market-detail {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.main-price-container {
+    text-align: left;
+}
+
+.price-large {
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.price-change-container {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.market-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 調整為3欄 */
+    gap: 15px 30px;
+    text-align: right;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-item .label {
+    font-size: 12px;
+    color: #7f8c8d;
+    margin-bottom: 2px;
+}
+
+.info-item .value {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.chart-header-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+.range-selector {
+    display: flex;
+    background: #f1f2f6;
+    border-radius: 6px;
+    padding: 2px;
+}
+
+.range-btn {
+    border: none;
+    background: none;
+    padding: 6px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    color: #7f8c8d;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.range-btn:hover {
+    color: #2c3e50;
+    background: #dfe4ea;
+}
+
+.range-btn.active {
+    background: #ffffff;
+    color: #2c3e50;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.chart-container {
+    position: relative;
+    height: 400px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.update-time {
+    margin-top: 15px;
+    text-align: right;
+    font-size: 12px;
+    color: #95a5a6;
+}
+
+/* Color Utilities */
+.text-up { color: var(--up-color); }
+.text-down { color: var(--down-color); }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .index-sidebar {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    }
+
+    .detail-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .main-price-container {
+        text-align: center;
+    }
+
+    .market-info {
+        text-align: center;
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

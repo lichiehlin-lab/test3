@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全球股市即時看板</title>
+    <link rel="stylesheet" href="stock.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <h1>大盤行情</h1>
+        <nav class="market-nav">
+            <button class="nav-btn active" data-market="tw">台股</button>
+            <button class="nav-btn" data-market="us">美股</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- 左側指數列表 -->
+        <aside class="index-sidebar" id="indexList">
+            <!-- 由 JS 動態生成 -->
+        </aside>
+
+        <!-- 右側詳細資訊 -->
+        <main class="market-detail">
+            <div class="detail-header">
+                <div class="main-price-container">
+                    <div class="price-large" id="currentPrice">--</div>
+                    <div class="price-change-container">
+                        <span class="change-val" id="priceChange">--</span>
+                        <span class="change-percent" id="priceChangePercent">(--%)</span>
+                    </div>
+                </div>
+                <div class="market-info">
+                    <div class="info-item">
+                        <span class="label">成交量</span>
+                        <span class="value" id="volume">--</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">昨收</span>
+                        <span class="value" id="prevClose">--</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">開盤</span>
+                        <span class="value" id="openPrice">--</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">最高</span>
+                        <span class="value" id="highPrice">--</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">最低</span>
+                        <span class="value" id="lowPrice">--</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-header-row">
+                <div class="range-selector">
+                    <button class="range-btn active" data-range="1d">1日</button>
+                    <button class="range-btn" data-range="5d">5日</button>
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="stockChart"></canvas>
+            </div>
+            
+            <div class="update-time">
+                資料更新時間: <span id="updateTime">--:--:--</span> (模擬數據)
+            </div>
+        </main>
+    </div>
+
+    <script src="stock.js"></script>
+</body>
+</html>
